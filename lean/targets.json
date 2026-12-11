@@ -24,6 +24,30 @@
           "value": "本题考察对任意乘法子集，相对幂等元与相对幂零元的覆盖条件能否刻画相对布尔环。"
         }
       },
+      "review": {
+        "boundary_cases": "The natural exponent must be positive, while one is allowed. Submonoids containing zero are permitted under the paper projection convention on page eleven. The two covering branches can overlap, and the unit restriction from the preceding proposition is absent.",
+        "correspondence": {
+          "conclusion": "Every element of that ring is relatively idempotent for the same chosen multiplicative subset, with an existential multiplier for each element.",
+          "correspondence": "The Lean ring and submonoid binders encode the ambient objects. Set union equality is expressed by a universal disjunction of the membership predicates. The implication and elementwise existential consequent express precisely the yes-or-no assertion asked in the paper.",
+          "definitions": "Page two defines relative idempotence by a submonoid multiplier whose product with the element equals its square. Pages three and eight define relative nilpotence by a submonoid multiplier annihilating a positive power. Page twelve defines relative Booleanity by relative idempotence of every element.",
+          "hypotheses": "The introduction assumes a commutative unital ring and multiplicative subset. The antecedent is the cover of the entire ring by the two relative predicates, with witnesses chosen separately for each element.",
+          "reviewer": "site-review-xk1_sYLCIL51-O7Mbcpw34rKSCYdB3_hCnL1U1btGMc",
+          "scope": "The target follows the explicit combined generalization on page fifteen. The earlier unit-restricted criterion and the distinct additive closure question on page eight have their own statements. The authors distinguish the relative and uniformly relative Boolean properties on page twelve.",
+          "source_statement": "The explicit general question on page fifteen immediately after Proposition Three dot Ten asks whether a ring covered by its relative idempotent and relative nilpotent elements must be a relative Boolean ring."
+        },
+        "dependencies": "The frozen file imports Mathlib and uses only standard ring structure, multiplicative submonoids, natural exponents and logical predicates. It needs no upstream theorem to state the problem.",
+        "domains": "The proposition ranges over all commutative unital ring types in the declared universe and their multiplicative submonoids, with witnesses in the ring and positive natural exponents.",
+        "evidence": {
+          "audit_sha256": "970dbdc3678e9894f3b0d1a4128174c204275b79ed84acc4bb4e0213a9018475",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2c9a46a2603974b79e4b3f306bd7100522432f140d10ef68f4c62e8ee30d4d19"
+        },
+        "nonvacuity": "The two element field with the identity submonoid satisfies the cover and the relative Boolean conclusion. Thus the covering condition is realizable. The given unrestricted domain permits testing negative instances as well.",
+        "preparer": "site-publication-3e162db9ed33337d4f58b4b133861a371e55f901",
+        "reviewer": "site-review-xk1_sYLCIL51-O7Mbcpw34rKSCYdB3_hCnL1U1btGMc",
+        "source_sha256": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c",
+        "target_digest": "6ed05898e034896e90a1aeaa766a7c48b7cb60ed96f09acf9fc7af8791ce4e8f"
+      },
       "source": {
         "authors": [
           "Driss Bennis",
@@ -37,7 +61,7 @@
         "revision": "3e162db9ed33337d4f58b4b133861a371e55f901",
         "sha256": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6ed05898e034896e90a1aeaa766a7c48b7cb60ed96f09acf9fc7af8791ce4e8f"
     }
   }
