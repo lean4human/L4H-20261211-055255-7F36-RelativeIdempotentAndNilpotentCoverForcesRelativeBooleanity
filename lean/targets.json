@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-055255-7F36-RelativeIdempotentAndNilpotentCoverForcesRelativeBooleanity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $R$ be a commutative ring with identity and let $S$ be a multiplicative subset of $R$. Define the sets of $S$-idempotent and $S$-nilpotent elements by\n\n$$S\\text{-}\\operatorname{idem}(R)=\\{a\\in R:\\exists s\\in S,\\ sa=a^2\\},$$\n$$S\\text{-}\\operatorname{nil}(R)=\\{a\\in R:\\exists s\\in S,\\ \\exists n\\in\\mathbb{N},\\ n\\ge 1,\\ sa^n=0\\}.$$\n\nA ring is $S$-Boolean if every element is $S$-idempotent. Suppose\n\n$$R=S\\text{-}\\operatorname{idem}(R)\\cup S\\text{-}\\operatorname{nil}(R).$$\n\nMust $R$ be an $S$-Boolean ring? In other words, does the covering hypothesis imply that for every $a\\in R$ there exists $s\\in S$ such that $sa=a^2$?",
+          "title": "Does a cover by relative idempotents and nilpotents force relative Booleanity?",
+          "value": "The question asks whether a covering criterion using relative idempotents and relative nilpotents characterizes relative Boolean rings for arbitrary multiplicative subsets."
+        },
+        "zh": {
+          "statement": "设 $R$ 为含幺交换环，$S$ 为 $R$ 的乘法闭子集。定义 $S$-幂等元和 $S$-幂零元的集合为\n\n$$S\\text{-}\\operatorname{idem}(R)=\\{a\\in R:\\exists s\\in S,\\ sa=a^2\\},$$\n$$S\\text{-}\\operatorname{nil}(R)=\\{a\\in R:\\exists s\\in S,\\ \\exists n\\in\\mathbb{N},\\ n\\ge 1,\\ sa^n=0\\}.$$\n\n若 $R$ 的每个元素均为 $S$-幂等元，则称 $R$ 为 $S$-布尔环。假设\n\n$$R=S\\text{-}\\operatorname{idem}(R)\\cup S\\text{-}\\operatorname{nil}(R).$$\n\n$R$ 是否必为 $S$-布尔环？换言之，上述覆盖条件是否蕴含对每个 $a\\in R$，均存在 $s\\in S$ 使得 $sa=a^2$？",
+          "title": "相对幂等元与相对幂零元覆盖能否推出相对布尔性？",
+          "value": "本题考察对任意乘法子集，相对幂等元与相对幂零元的覆盖条件能否刻画相对布尔环。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Driss Bennis",
+          "Ayoub Bouziri",
+          "Shiv Datt Kumar",
+          "Tushar Singh"
+        ],
+        "locator": "Section Three, page fifteen (printed and PDF), the question in the paragraph immediately following Proposition Three dot Ten.",
+        "path": "README.md",
+        "prior_credit": "Bennis, Bouziri, Kumar, and Singh pose the question after Proposition Three dot Ten in their March 2026 preprint. Their proposition extends the classical Boolean ring criterion of D. F. Anderson and A. Badawi, cited as reference one, to relative idempotents and ordinary nilpotents under a restriction on the multiplicative subset. The preprint credits B. Ersoy, Ü. Tekir, and E. Yıldız in reference eight for the notions of relative idempotence and relative nilpotence.",
+        "revision": "3e162db9ed33337d4f58b4b133861a371e55f901",
+        "sha256": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c"
+      },
+      "state": "preparing",
+      "target_digest": "6ed05898e034896e90a1aeaa766a7c48b7cb60ed96f09acf9fc7af8791ce4e8f"
+    }
+  }
 }
