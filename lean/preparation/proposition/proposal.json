@@ -1,0 +1,114 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Quantify over every commutative ring $R$ with identity and every multiplicative submonoid $S\\subseteq R$ (so $1\\in S$).",
+      "id": "domain",
+      "lean_fragment": "∀ (R : Type u) [CommRing R] (S : Submonoid R)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$S\\text{-}\\operatorname{idem}(R)=\\{a\\in R:\\exists s\\in S,\\ sa=a^2\\},$$",
+      "id": "idempotents",
+      "lean_fragment": "(∃ s : R, s ∈ S ∧ s * a = a ^ 2)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$S\\text{-}\\operatorname{nil}(R)=\\{a\\in R:\\exists s\\in S,\\ \\exists n\\in\\mathbb{N},\\ n\\ge 1,\\ sa^n=0\\}.$$",
+      "id": "nilpotents",
+      "lean_fragment": "(∃ s : R, s ∈ S ∧ ∃ n : ℕ, 0 < n ∧ s * a ^ n = 0)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$R=S\\text{-}\\operatorname{idem}(R)\\cup S\\text{-}\\operatorname{nil}(R).$$",
+      "id": "cover",
+      "lean_fragment": "(∀ a : R,\n      (∃ s : R, s ∈ S ∧ s * a = a ^ 2) ∨\n      (∃ s : R, s ∈ S ∧ ∃ n : ℕ, 0 < n ∧ s * a ^ n = 0))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For each element the covering hypothesis allows an idempotence witness in $S$ or a nilpotence witness in $S$ together with a positive integer exponent. The witnesses may depend on that element.",
+      "id": "witness-scope",
+      "lean_fragment": "(∀ a : R,\n      (∃ s : R, s ∈ S ∧ s * a = a ^ 2) ∨\n      (∃ s : R, s ∈ S ∧ ∃ n : ℕ, 0 < n ∧ s * a ^ n = 0))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Must $R$ be an $S$-Boolean ring? In other words, does the covering hypothesis imply that for every $a\\in R$ there exists $s\\in S$ such that $sa=a^2$?",
+      "id": "boolean-conclusion",
+      "lean_fragment": "→\n    ∀ a : R, ∃ s : R, s ∈ S ∧ s * a = a ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The question is the general implication stated after the proposition, with no restriction on the units contained in $S$.",
+      "id": "unrestricted-multipliers",
+      "lean_fragment": "∀ (R : Type u) [CommRing R] (S : Submonoid R)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3e162db9ed33337d4f58b4b133861a371e55f901",
+  "reading": {
+    "en": {
+      "contribution": "The frozen proposition expresses the explicit general question after Proposition Three dot Ten. It asks whether every element being relatively idempotent or relatively nilpotent implies that every element is relatively idempotent, for arbitrary commutative unital rings and multiplicative submonoids. The witnesses and positive exponents may depend on the individual element.",
+      "credit": "Driss Bennis, Ayoub Bouziri, Shiv Datt Kumar and Tushar Singh pose this question on page fifteen of their March 2026 preprint On the S-version of some special elements in commutative rings. They credit Anderson and Badawi for the classical Boolean ring criterion, and Ersoy, Tekir and Yıldız for relative idempotence and relative nilpotence.",
+      "motivation": "Classical Boolean rings admit a characterization by a cover using idempotent and nilpotent elements. The paper establishes a relative version with ordinary nilpotents under a restriction on the units in the multiplicative subset, and asks how far the restriction and the nilpotence condition can be relaxed.",
+      "statement": "Let $R$ be a commutative ring with identity and let $S$ be a multiplicative subset of $R$. Define the sets of $S$-idempotent and $S$-nilpotent elements by\n\n$$S\\text{-}\\operatorname{idem}(R)=\\{a\\in R:\\exists s\\in S,\\ sa=a^2\\},$$\n$$S\\text{-}\\operatorname{nil}(R)=\\{a\\in R:\\exists s\\in S,\\ \\exists n\\in\\mathbb{N},\\ n\\ge 1,\\ sa^n=0\\}.$$\n\nA ring is $S$-Boolean if every element is $S$-idempotent. Suppose\n\n$$R=S\\text{-}\\operatorname{idem}(R)\\cup S\\text{-}\\operatorname{nil}(R).$$\n\nMust $R$ be an $S$-Boolean ring? In other words, does the covering hypothesis imply that for every $a\\in R$ there exists $s\\in S$ such that $sa=a^2$?",
+      "title": "Does a cover by relative idempotents and nilpotents force relative Booleanity?"
+    },
+    "zh": {
+      "contribution": "冻结命题完整表达命题三点十后明示的一般问题。它询问对于任意含幺交换环及其任意乘法子幺半群，当每一个元素为相对幂等元或相对幂零元时，是否每一个元素都为相对幂等元。乘子见证及正整数指数均允许随元素选择。",
+      "credit": "Driss Bennis、Ayoub Bouziri、Shiv Datt Kumar 与 Tushar Singh 在二零二六年三月十九日的预印本《交换环中若干特殊元素的相对版本》第十五页提出本问。原作者将经典布尔环刻画归功于 Anderson 和 Badawi，并将相对幂等性及相对幂零性的定义归功于 Ersoy、Tekir 和 Yıldız。",
+      "motivation": "经典布尔环可以由幂等元与幂零元的覆盖条件刻画。原论文在乘法子集中仅允许单位元作为可逆元素的条件下，以相对幂等元与普通幂零元给出相对版本，进而追问能否放宽单位条件及幂零性条件。",
+      "statement": "设 $R$ 为含幺交换环，$S$ 为 $R$ 的乘法闭子集。定义 $S$-幂等元和 $S$-幂零元的集合为\n\n$$S\\text{-}\\operatorname{idem}(R)=\\{a\\in R:\\exists s\\in S,\\ sa=a^2\\},$$\n$$S\\text{-}\\operatorname{nil}(R)=\\{a\\in R:\\exists s\\in S,\\ \\exists n\\in\\mathbb{N},\\ n\\ge 1,\\ sa^n=0\\}.$$\n\n若 $R$ 的每个元素均为 $S$-幂等元，则称 $R$ 为 $S$-布尔环。假设\n\n$$R=S\\text{-}\\operatorname{idem}(R)\\cup S\\text{-}\\operatorname{nil}(R).$$\n\n$R$ 是否必为 $S$-布尔环？换言之，上述覆盖条件是否蕴含对每个 $a\\in R$，均存在 $s\\in S$ 使得 $sa=a^2$？",
+      "title": "相对幂等元与相对幂零元覆盖能否推出相对布尔性？"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-055255-7F36-RelativeIdempotentAndNilpotentCoverForcesRelativeBooleanity",
+  "review_scope": {
+    "boundary_cases": "The natural exponent must be positive, while one is allowed. Submonoids containing zero are permitted under the paper projection convention on page eleven. The two covering branches can overlap, and the unit restriction from the preceding proposition is absent.",
+    "correspondence": {
+      "conclusion": "Every element of that ring is relatively idempotent for the same chosen multiplicative subset, with an existential multiplier for each element.",
+      "correspondence": "The Lean ring and submonoid binders encode the ambient objects. Set union equality is expressed by a universal disjunction of the membership predicates. The implication and elementwise existential consequent express precisely the yes-or-no assertion asked in the paper.",
+      "definitions": "Page two defines relative idempotence by a submonoid multiplier whose product with the element equals its square. Pages three and eight define relative nilpotence by a submonoid multiplier annihilating a positive power. Page twelve defines relative Booleanity by relative idempotence of every element.",
+      "hypotheses": "The introduction assumes a commutative unital ring and multiplicative subset. The antecedent is the cover of the entire ring by the two relative predicates, with witnesses chosen separately for each element.",
+      "reviewer": "site-review-xk1_sYLCIL51-O7Mbcpw34rKSCYdB3_hCnL1U1btGMc",
+      "scope": "The target follows the explicit combined generalization on page fifteen. The earlier unit-restricted criterion and the distinct additive closure question on page eight have their own statements. The authors distinguish the relative and uniformly relative Boolean properties on page twelve.",
+      "source_statement": "The explicit general question on page fifteen immediately after Proposition Three dot Ten asks whether a ring covered by its relative idempotent and relative nilpotent elements must be a relative Boolean ring."
+    },
+    "dependencies": "The frozen file imports Mathlib and uses only standard ring structure, multiplicative submonoids, natural exponents and logical predicates. It needs no upstream theorem to state the problem.",
+    "domains": "The proposition ranges over all commutative unital ring types in the declared universe and their multiplicative submonoids, with witnesses in the ring and positive natural exponents.",
+    "nonvacuity": "The two element field with the identity submonoid satisfies the cover and the relative Boolean conclusion. Thus the covering condition is realizable. The given unrestricted domain permits testing negative instances as well.",
+    "preparer": "site-publication-3e162db9ed33337d4f58b4b133861a371e55f901",
+    "reviewer": "site-review-xk1_sYLCIL51-O7Mbcpw34rKSCYdB3_hCnL1U1btGMc",
+    "source_sha256": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c",
+    "target_digest": "6ed05898e034896e90a1aeaa766a7c48b7cb60ed96f09acf9fc7af8791ce4e8f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Driss Bennis",
+      "Ayoub Bouziri",
+      "Shiv Datt Kumar",
+      "Tushar Singh"
+    ],
+    "locator": "Section Three, page fifteen (printed and PDF), the question in the paragraph immediately following Proposition Three dot Ten.",
+    "path": "README.md",
+    "prior_credit": "Bennis, Bouziri, Kumar, and Singh pose the question after Proposition Three dot Ten in their March 2026 preprint. Their proposition extends the classical Boolean ring criterion of D. F. Anderson and A. Badawi, cited as reference one, to relative idempotents and ordinary nilpotents under a restriction on the multiplicative subset. The preprint credits B. Ersoy, Ü. Tekir, and E. Yıldız in reference eight for the notions of relative idempotence and relative nilpotence.",
+    "revision": "3e162db9ed33337d4f58b4b133861a371e55f901",
+    "sha256": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c"
+  },
+  "source_digest": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c",
+  "sources": {
+    "README.md": {
+      "sha256": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nuniverse u\n\ndef wishpool_target_prop : Prop :=\n  ∀ (R : Type u) [CommRing R] (S : Submonoid R),\n    (∀ a : R,\n      (∃ s : R, s ∈ S ∧ s * a = a ^ 2) ∨\n      (∃ s : R, s ∈ S ∧ ∃ n : ℕ, 0 < n ∧ s * a ^ n = 0)) →\n    ∀ a : R, ∃ s : R, s ∈ S ∧ s * a = a ^ 2\n",
+    "state": "preparing",
+    "target_digest": "6ed05898e034896e90a1aeaa766a7c48b7cb60ed96f09acf9fc7af8791ce4e8f"
+  },
+  "target_id": "proposition"
+}

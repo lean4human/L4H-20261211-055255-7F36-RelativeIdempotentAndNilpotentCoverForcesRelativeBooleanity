@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The submonoid type permits a subset containing zero, consistent with the paper discussion of projections on page eleven. The zero ring is a permitted unital ring.",
+      "clause": "domain",
+      "conclusion": "The requested implication is quantified over the entire ring and its chosen subset, with no fixed ring or finite cardinality.",
+      "definitions": "The commutative ring typeclass supplies addition, multiplication and the multiplicative identity. A submonoid contains the identity and is closed under multiplication.",
+      "dependencies": "The domain uses the standard Mathlib commutative ring and submonoid types, which directly provide the structures specified in the source.",
+      "hypotheses": "The introduction fixes a commutative ring with identity and a multiplicative subset. The frozen manuscript explicitly states the submonoid convention, consistent with Remarks Two dot Two.",
+      "nonvacuity": "The two element field with the submonoid consisting of its identity instantiates the domain and satisfies the covering antecedent.",
+      "quantifiers": "The initial universal binder ranges over each ring type in the declared universe and each multiplicative submonoid of that ring.",
+      "scope_and_credit": "The paper by Bennis, Bouziri, Kumar and Singh sets these conventions on page one. The open question occurs on page fifteen after Proposition Three dot Ten.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero and one satisfy this predicate with the identity as witness. Elements of the submonoid can also witness their own relative idempotence.",
+      "clause": "idempotents",
+      "conclusion": "The very same existential equation is required for every element in the final relative Boolean conclusion, so the idempotence predicate retains its meaning throughout.",
+      "definitions": "The defining equation multiplies the element by the witness and equates the product to the square of the element, matching the opening of Section Two exactly.",
+      "dependencies": "The fragment uses ring multiplication, squaring, submonoid membership, conjunction and existential quantification from Mathlib and Lean.",
+      "hypotheses": "This is one branch of the elementwise covering assumption. Membership in the submonoid and the idempotence equation must hold for the same witness.",
+      "nonvacuity": "The square equation holds for the identity element with the identity multiplier in every allowed ring and submonoid.",
+      "quantifiers": "For each ring element in the covering antecedent, the idempotence alternative introduces its own existential multiplier in the chosen submonoid.",
+      "scope_and_credit": "Page two recalls relative idempotence from Ersoy, Tekir and Yildiz, reference eight. This predicate is used by the four proposers in the question on page fifteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The smallest allowed exponent is one. Exponent zero is excluded. A zero member of the multiplicative subset can witness relative nilpotence for every element, as the definition permits.",
+      "clause": "nilpotents",
+      "conclusion": "Relative nilpotence supplies the second covering alternative, while the requested conclusion still requires relative idempotence of every element.",
+      "definitions": "Page three defines relative nilpotence by a submonoid multiplier times a positive power equalling zero, and page eight repeats this definition.",
+      "dependencies": "The fragment relies on natural number powers in a ring, the zero element, strict order on natural numbers, and submonoid membership.",
+      "hypotheses": "The conjunction requires submonoid membership, strict positivity of the natural exponent, and vanishing of the weighted power. Strict positivity is equivalent to being at least one.",
+      "nonvacuity": "The zero element has the positive exponent one and the identity multiplier as witnesses in every admissible ring.",
+      "quantifiers": "For each ring element the second branch allows an existential ring multiplier and an existential natural exponent, both selected for that element.",
+      "scope_and_credit": "The definition on pages three and eight is credited in the paper to Ersoy, Tekir and Yildiz. The explicit open question on page fifteen uses relative nilpotents.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Membership in both branches is allowed. The union need not be disjoint, and the two branches need not use identical witnesses.",
+      "clause": "cover",
+      "conclusion": "The implication concludes that every element satisfies the first branch, which is exactly the relative Boolean property.",
+      "definitions": "The two predicates define subsets of the ring. Equality of their union with the whole ring is therefore equivalent to membership in at least one subset for every element.",
+      "dependencies": "The expression uses ordinary universal and existential binders, disjunction and the existing ring and submonoid operations. No extra algebraic property is supplied.",
+      "hypotheses": "The covering antecedent is precisely the equality of the ring with the union of relative idempotents and relative nilpotents in the explicit question.",
+      "nonvacuity": "In the two element field with the identity submonoid every element is idempotent, so the universal covering assumption is realizable.",
+      "quantifiers": "The universal binder over ring elements precedes the disjunction, so each element may satisfy either covering branch with its own witnesses.",
+      "scope_and_credit": "The four authors explicitly pose this relative covering equality on page fifteen. Their preceding Proposition Three dot Ten treats ordinary nilpotents with a condition on units.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The elementwise binders allow repeated witnesses, including the identity wherever it works. No uniform exponent or common multiplier is imposed.",
+      "clause": "witness-scope",
+      "conclusion": "The conclusion has an independent existential multiplier under its own universal element binder, as required by the nonuniform relative Boolean definition.",
+      "definitions": "Relative idempotence and relative nilpotence are elementwise predicates by the definitions on pages two, three and eight.",
+      "dependencies": "The nesting is encoded directly with Lean universal and existential binders, using Mathlib for the ring and submonoid structure.",
+      "hypotheses": "The antecedent allows a different multiplier for different elements and a different positive exponent for each relative nilpotent element.",
+      "nonvacuity": "An ordinary Boolean ring with the identity submonoid supplies witnesses for every element, so the elementwise premise admits actual examples.",
+      "quantifiers": "The ring and submonoid are universally chosen first, then the element is universally chosen, then the existential witnesses occur inside the relevant branch.",
+      "scope_and_credit": "Definitions Three dot One distinguish relative Boolean rings from uniformly relative Boolean rings. The explicit source question names the former property.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The conclusion includes zero and one and all other ring elements. It does not require a single multiplier that serves the entire ring.",
+      "clause": "boolean-conclusion",
+      "conclusion": "The arrow goes from the covering property to relative Booleanity, and the consequent repeats the idempotence equation for all ring elements.",
+      "definitions": "Definitions Three dot One first part defines the relative Boolean property as every ring element being relatively idempotent, using the equation recalled on page two.",
+      "dependencies": "The frozen target directly uses Mathlib ring multiplication and natural powers, submonoid membership and the logical implication binder.",
+      "hypotheses": "The premise is the exact elementwise covering disjunction preceding the implication arrow. There are no further hypotheses in the explicit question.",
+      "nonvacuity": "The implication concerns a realizable antecedent, as seen in the two element field with the identity submonoid. Both possible proof directions can be assessed against the frozen proposition.",
+      "quantifiers": "For every element of the already universally quantified ring, the consequent introduces a multiplier which may depend on that element.",
+      "scope_and_credit": "The question immediately after Proposition Three dot Ten on page fifteen is the original question of Bennis, Bouziri, Kumar and Singh. A proof or disproof concerns that assertion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The submonoid can contain additional units, nonunits or zero under the paper convention. In particular the multiplicative group of units is an admissible choice.",
+      "clause": "unrestricted-multipliers",
+      "conclusion": "The goal is the general implication with relative nilpotents in the antecedent and relative Booleanity in the consequent, so the prior restriction is properly absent.",
+      "definitions": "The unital multiplicative subset is represented as a submonoid of the commutative ring, using the same set in the antecedent and consequent.",
+      "dependencies": "The unrestricted binder uses the existing Mathlib submonoid type and introduces no auxiliary axioms or specialized upstream declarations.",
+      "hypotheses": "The source paragraph asks whether the unit restriction can be removed and ordinary nilpotents replaced by relative nilpotents, and then states the combined covering question explicitly.",
+      "nonvacuity": "A submonoid consisting of the identity in the two element field satisfies the premise. The larger unit subsets allowed by the question are also legitimate domain instances.",
+      "quantifiers": "The universal quantification over the submonoid has no added premise about its units or about individual multipliers.",
+      "scope_and_credit": "The four authors pose the extension after Proposition Three dot Ten, which they attribute to a classical criterion of Anderson and Badawi in reference one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2c9a46a2603974b79e4b3f306bd7100522432f140d10ef68f4c62e8ee30d4d19",
+  "repository": "lean4human/L4H-20261211-055255-7F36-RelativeIdempotentAndNilpotentCoverForcesRelativeBooleanity",
+  "reviewer_operation": "site-review-xk1_sYLCIL51-O7Mbcpw34rKSCYdB3_hCnL1U1btGMc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I independently checked the fixed March 2026 paper on pages one, two, three, eight, eleven, twelve and fifteen against the frozen manuscript and Lean target. The explicit question after Proposition Three dot Ten, its ambient objects, the two membership predicates, the positivity condition, the elementwise witness scopes, the complete covering antecedent and the relative Boolean conclusion are all accounted for. The earlier criterion and the separately stated Problem Two dot Nine have distinct scopes. The manuscript takes the general yes-or-no question in the affirmative direction, permitting a proof of the proposition or of its negation.",
+  "source_digest": "eba26d9913adc8852610bf45dd7dc472373bce9334eb11d0196e6824b041de7c",
+  "target_id": "proposition"
+}
